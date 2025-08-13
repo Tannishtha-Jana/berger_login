@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stock Query</title>
+  <link rel="stylesheet" href="sku.css" />
+</head>
+<body>
+
+  <div class="query-box" >
+    <div class="title">STOCK QUERY</div>
+
+    <form class="sku-form" action="/sku" method="post" aria-label="sku-form">
+      <label for="sku">SKU</label>
+      <div class="input-group">
+        <input type="text" id="sku" name="sku" placeholder="Enter SKU" required />
+        <button type="submit">CHECK</button>
+      </div>
+    </form>
+
+    <div class="result-table">
+      <table>
+        <thead>
+          <tr>
+            <th>SUBINVENTORY</th>
+            <th>STOCKS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Placeholder rows -->
+          <tr>
+            <td>ABC</td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+<script type="module" src="sku_backend.js"></script>
+</html>

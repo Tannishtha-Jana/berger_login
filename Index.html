@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <form class="login-card" action="/login" method="post" aria-label="Login form">
+    <div class="title-badge">Login</div>
+
+    <div class="field">
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Enter your username"
+        required
+        autocomplete="username"
+        aria-required="true"
+      />
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter your password"
+        required
+        autocomplete="current-password"
+        aria-required="true"
+      />
+    </div>
+
+    <div class="submit-wrapper">
+      <button type="submit">Login</button>
+    </div>
+  </form>
+</body>
+<script type="module" src="script_login.js"></script>
+</html>

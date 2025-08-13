@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Limit Update</title>
+  <link rel="stylesheet" href="cust.css" />
+</head>
+<body>
+  <div class="update-box">
+    <form class="customer-form" action="/login" method="post" aria-label="customer-form">
+      <label for="code">Customer Code :</label>
+      <input type="text" id="code" name="code" placeholder="Enter Code" required />
+   
+
+    <div class="result-table">
+      <table>
+        <thead>
+          <tr>
+            <th>NAME</th>
+            <th>DEPO</th>
+            <th></th>
+            <th>LIMITS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Placeholder rows -->
+          <tr>
+            <td>ABC</td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="update-button">
+      <button type="submit">UPDATE</button>
+    </div>
+     </form>
+  </div>
+  <script type="module" src="cust_script.js"></script>
+</body>
+</html>
